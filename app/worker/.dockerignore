@@ -1,0 +1,13 @@
+# 1. Ignore Everything
+*
+
+# 2. Allow Config Files
+!pyproject.toml
+!uv.lock
+
+# 3. Allow App Structure (Crucial Fix)
+!app/
+# ...but ignore everything inside app...
+app/*
+# ...except the worker folder!
+!app/worker/

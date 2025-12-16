@@ -1,0 +1,22 @@
+[project]
+name = "ai-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "aws-cdk-lib>=2.232.2",
+    "boto3>=1.42.9",
+    "constructs>=10.4.4",
+]
+
+[dependency-groups]
+dev = [
+    "moto>=5.1.18",
+    "pytest>=9.0.2",
+    "pytest-cov>=7.0.0",
+]
+worker = [
+    "boto3>=1.42.9",
+    "loguru>=0.7.3",
+]
